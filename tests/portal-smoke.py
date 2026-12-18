@@ -30,6 +30,7 @@ for url in page.links:
     if url.startswith('#'): assert url[1:] in page.ids, url
     elif not urlparse(url).scheme: assert (root/url).is_file(), url
 for file in page.images+page.styles: assert (root/file).is_file(), file
+assert 'assets/logo-institut.png' in page.images
 assert 'lang="ca"' in (root/'index.html').read_text()
 assert (root/'assets/aprenentatge-en-joc.webp').stat().st_size<400000
 print('PASS: tres fitxes, un únic enllaç extern verificat, ancoratges i recursos locals, text alternatiu, català i absència de registre o scripts.')

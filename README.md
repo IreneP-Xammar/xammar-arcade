@@ -19,7 +19,9 @@ La branca `develop` és el lloc de desenvolupament; `main` només conté la vers
 
 ## Recursos visuals
 
-Imatge de portada original generada per al projecte amb ImageGen, a `assets/aprenentatge-en-joc.webp`. Representa aprenentatge lúdic amb objectes de diferents disciplines; és una il·lustració ambiental, no un diagrama científic. El logotip tipogràfic i la paleta proposats són provisionals fins que la persona responsable els validi.
+Imatge de portada original generada per al projecte amb ImageGen, a `assets/aprenentatge-en-joc.webp`. Representa aprenentatge lúdic amb objectes de diferents disciplines; és una il·lustració ambiental, no un diagrama científic. La identitat tipogràfica i la paleta del portal es mantenen diferenciades de la identitat institucional.
+
+Logotip oficial de l’Institut Eugeni Xammar: `assets/logo-institut.png`, còpia íntegra del [fitxer oficial facilitat des del Moodle de l’institut](https://educaciodigital.cat/inseugenixammar/moodle/pluginfile.php/1/core_admin/logocompact/300x300/1797405210/Logo%20Institut%20ubuntu%20condensed.png). Ús autoritzat per la persona responsable del projecte. Es conserva el fitxer original, sense alterar-ne els colors ni les proporcions, i es carrega localment per no dependre de l’adreça del Moodle.
 
 ## Comprovacions
 
